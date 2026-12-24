@@ -14,9 +14,8 @@ const config = {
   },
   basePath,
   trailingSlash: true,
-  experimental: {
-    typedRoutes: true,
-  },
+  typedRoutes: true,
+  agentRules: false,
 }
 
 module.exports = withBoundleAnalyzer(config)
