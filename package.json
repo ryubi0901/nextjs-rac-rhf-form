@@ -1,5 +1,5 @@
 {
-  "name": "template-nextjs",
+  "name": "nextjs-rac-rhf-form",
   "license": "UNLICENSED",
   "scripts": {
     "analyze": "ANALYZE=true npm run build",
